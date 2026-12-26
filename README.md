@@ -51,31 +51,36 @@
 ### **Main PC I Use**
 
 ```sh
-prayoadmii@hp:~$ neofetch
-             ...-:::::-...                 prayoadmii@hp 
-          .-MMMMMMMMMMMMMMM-.              ------------- 
-      .-MMMM`..-:::::::-..`MMMM-.          OS: Linux Mint 22.3 x86_64 
-    .:MMMM.:MMMMMMMMMMMMMMM:.MMMM:.        Host: HP Laptop 15s-fq1xxx 
-   -MMM-M---MMMMMMMMMMMMMMMMMMM.MMM-       Kernel: 7.0.0-44-generic 
- `:MMM:MM`  :MMMM:....::-...-MMMM:MMM:`    Uptime: 2 hours, 16 mins 
- :MMM:MMM`  :MM:`  ``    ``  `:MMM:MMM:    Packages: 3768 (dpkg), 41 (flatpak) 
-.MMM.MMMM`  :MM.  -MM.  .MM-  `MMMM.MMM.   Shell: bash 5.2.21 
-:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM-MMM:   Resolution: 1920x1080 
-:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM:MMM:   DE: Cinnamon 6.6.9 
-:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM-MMM:   WM: Mutter (Muffin) 
-.MMM.MMMM`  :MM:--:MM:--:MM:  `MMMM.MMM.   WM Theme: Mint-Y-Dark-Aqua (Mint-Y) 
- :MMM:MMM-  `-MMMMMMMMMMMM-`  -MMM-MMM:    Theme: Mint-Y-Dark-Aqua [GTK2/3] 
-  :MMM:MMM:`                `:MMM:MMM:     Icons: Mint-Y-Sand [GTK2/3] 
-   .MMM.MMMM:--------------:MMMM.MMM.      Terminal: lxterminal 
-     '-MMMM.-MMMMMMMMMMMMMMM-.MMMM-'       Terminal Font: Monospace 10 
-       '.-MMMM``--:::::--``MMMM-.'         CPU: Intel i5-1035G1 (8) @ 3.600GHz 
-            '-MMMMMMMMMMMMM-'              GPU: Intel Iris Plus Graphics G1 
-               ``-:::::-``                 Memory: 3039MiB / 7625MiB 
+prayoadmii@hp:~$ fastfetch 
+             ...-:::::-...                  prayoadmii@hp
+          .-MMMMMMMMMMMMMMM-.               -------------
+      .-MMMM`..-:::::::-..`MMMM-.           OS: Linux Mint 27 x86_64
+    .:MMMM.:MMMMMMMMMMMMMMM:.MMMM:.         Host: HP Laptop 15s-fq1xxx
+   -MMM-M---MMMMMMMMMMMMMMMMMMM.MMM-        Kernel: Linux 7.0.0-56-generic
+ `:MMM:MM`  :MMMM:....::-...-MMMM:MMM:`     Uptime: 6 hours, 30 mins
+ :MMM:MMM`  :MM:`  ``    ``  `:MMM:MMM:     Packages: 3661 (dpkg), 38 (flatpak-system), 11 (flatpak-user)
+.MMM.MMMM`  :MM.  -MM.  .MM-  `MMMM.MMM.    Shell: bash 5.3.9
+:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM-MMM:    Display (CMN15F5): 1920x1080 @ 1.5x in 16", 60 Hz [Built-in]
+:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM:MMM:    DE: Cinnamon 6.8.7
+:MMM:MMMM`  :MM.  -MM-  .MM:  `MMMM-MMM:    WM: Muffin (X11)
+.MMM.MMMM`  :MM:--:MM:--:MM:  `MMMM.MMM.    WM Theme: Mint-Y-Dark-Blue (Mint-Y)
+ :MMM:MMM-  `-MMMMMMMMMMMM-`  -MMM-MMM:     Theme: Mint-Y-Dark-Aqua [GTK2/3/4]
+  :MMM:MMM:`                `:MMM:MMM:      Icons: Mint-Y-Sand [GTK2/3/4]
+   .MMM.MMMM:--------------:MMMM.MMM.       Font: Fredoka One (10pt) [GTK2/3/4]
+     '-MMMM.-MMMMMMMMMMMMMMM-.MMMM-'        Cursor: Bibata-Modern-Classic (44px)
+       '.-MMMM``--:::::--``MMMM-.'          Terminal: lxterminal 0.4.1
+            '-MMMMMMMMMMMMM-'               Terminal Font: Monospace (10pt)
+               ``-:::::-``                  CPU: Intel(R) Core(TM) i5-1035G1 (8) @ 3.60 GHz
+                                            GPU: Intel Iris Plus Graphics G1 (Ice Lake) @ 1.05 GHz [Integrated]
+                                            Memory: 5.57 GiB / 7.45 GiB (75%)
+                                            Swap: 6.27 GiB / 19.72 GiB (32%)
+                                            Disk (/): 321.05 GiB / 467.89 GiB (69%) - ext4
+                                            Local IP (wlo1): 192.168.1.80/24
+                                            Battery (Primary): 100% [AC Connected]
+                                            Locale: en_US.UTF-8
 
-                                                                   
-                                                                   
-
-
+                                                                    
+                                                                    
 prayoadmii@hp:~$ 
 ```
 
